@@ -1,0 +1,39 @@
+Background music attribution / 背景音乐署名
+
+Title / 曲名: Gymnopedie No. 1
+Composer / 作曲: Erik Satie
+Performer and recording artist / 演奏与录音: Kevin MacLeod (incompetech.com)
+ISRC: USUAN1100787
+
+Official track page / 作者官方曲目页:
+https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100787
+
+Official track metadata / 作者官方曲库元数据:
+https://incompetech.com/music/royalty-free/pieces.json
+
+Original MP3 source / 官方MP3来源:
+https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gymnopedie%20No%201.mp3
+
+License / 录音许可: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+Author-provided attribution / 作者提供的署名格式:
+"Gymnopedie No. 1" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+Modifications / 是否改动:
+The official MP3 audio is unedited: no clipping, remixing, pitch/speed change, or transcoding.
+Only the local filename was changed to bgm.mp3.
+音频未剪辑、混音、变调、变速或转码，仅将文件名改为 bgm.mp3。
+
+Use in this project / 本项目使用:
+Used as optional background music for the anniversary website. User-controlled playback,
+volume and looping do not imply endorsement by the composer or recording artist.
+许可允许在履行署名等条件时复制、传播和改编；本文件中的音频署名与许可不覆盖
+你们的照片、聊天记录、小信或其他独立内容。
+
+Verified / 核对日期: 2026-12-03 (Asia/Shanghai)
+The official track page displays the CC BY 4.0 attribution block; the official catalog lists
+Piano, a duration of 00:03:07 and filename Gymnopedie No 1.mp3 for this ISRC.
